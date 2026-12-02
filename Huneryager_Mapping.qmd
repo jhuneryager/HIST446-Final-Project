@@ -116,7 +116,7 @@ mention_shares %>%
 
 Read this table before you map it. Which regions have a bigger share of the curriculum than of the news? Which have a bigger share of the news than of the curriculum?
 
->
+> Western Europe and Latin America are more in the catalogs than the newspapers. Middle East & N Africa and South and Southeast Asia are in the newspapers more.
 
 ## 3. Assign countries to your regions
 
@@ -136,11 +136,11 @@ Country names have to match the map's spelling: for example, `UK`, `Czech Republ
 
 country_regions <- tribble(
   ~region, ~countries,
-  "Western Europe", "UK, Ireland, France, Germany, Italy, Spain, Portugal, Belgium, Netherlands, Luxembourg, Switzerland, Austria, Denmark, Norway, Sweden, Finland, Iceland, Greece",
-  "Soviet Union & E. Europe", "Russia, Ukraine, Belarus, Moldova, Estonia, Latvia, Lithuania, Georgia, Armenia, Azerbaijan, Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, Poland, Czech Republic, Slovakia, Hungary, Romania, Bulgaria, Serbia, Croatia, Slovenia, Bosnia and Herzegovina, Montenegro, North Macedonia, Kosovo, Albania",
-  "Middle East & N. Africa", "Israel, Palestine, Lebanon, Syria, Jordan, Iraq, Iran, Kuwait, Saudi Arabia, Yemen, Oman, United Arab Emirates, Qatar, Bahrain, Egypt, Libya, Tunisia, Algeria, Morocco, Western Sahara, Turkey, Cyprus",
+  "Western Europe", "UK, Ireland, France, Germany, Italy, Spain, Portugal, Belgium, Netherlands, Luxembourg, Switzerland, Austria, Denmark, Norway, Sweden, Finland, Iceland, Greece, Turkey, Czech Republic",
+  "Soviet Union & E. Europe", "Russia, Ukraine, Belarus, Moldova, Estonia, Latvia, Lithuania, Georgia, Armenia, Azerbaijan, Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, Poland, Slovakia, Hungary, Romania, Bulgaria, Serbia, Croatia, Slovenia, Bosnia and Herzegovina, Montenegro, North Macedonia, Kosovo, Albania",
+  "Middle East & N. Africa", "Israel, Palestine, Lebanon, Syria, Jordan, Iraq, Iran, Kuwait, Saudi Arabia, Yemen, Oman, United Arab Emirates, Qatar, Bahrain, Egypt, Libya, Tunisia, Algeria, Morocco, Western Sahara, Cyprus, Afghanistan",
   "East Asia", "China, Taiwan, Japan, North Korea, South Korea, Mongolia",
-  "South & Southeast Asia", "India, Pakistan, Afghanistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Indonesia, Philippines, Brunei, Timor-Leste",
+  "South & Southeast Asia", "India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Indonesia, Philippines, Brunei, Timor-Leste",
   "Africa", "Nigeria, Kenya, Ethiopia, Eritrea, Somalia, Sudan, South Sudan, Ghana, Democratic Republic of the Congo, Republic of Congo, South Africa, Zimbabwe, Zambia, Mozambique, Angola, Namibia, Botswana, Tanzania, Uganda, Rwanda, Burundi, Malawi, Madagascar, Cameroon, Chad, Niger, Mali, Mauritania, Senegal, Gambia, Guinea, Guinea-Bissau, Sierra Leone, Liberia, Ivory Coast, Burkina Faso, Togo, Benin, Central African Republic, Gabon, Equatorial Guinea, Lesotho, Swaziland, Djibouti",
   "Latin America", "Mexico, Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica, Panama, Cuba, Haiti, Dominican Republic, Jamaica, Puerto Rico, Bahamas, Trinidad, Grenada, Barbados, Colombia, Venezuela, Ecuador, Peru, Bolivia, Brazil, Paraguay, Uruguay, Argentina, Chile, Guyana, Suriname, French Guiana",
   "Oceania", "Australia, New Zealand, Papua New Guinea, Fiji, Solomon Islands, Vanuatu, Samoa, Tonga, New Caledonia"
@@ -201,7 +201,7 @@ world_map <- ggplot(map_data_by_panel, aes(x = long, y = lat, group = group, fil
   coord_quickmap() +
   scale_fill_gradient(low = "#DCE6F0", high = "#08306B", na.value = "grey85",
                       name = "Share of\nregion mentions (%)") +
-  labs(title = "REPLACE-ME: your claim, as a sentence",
+  labs(title = "The Impact of World Events on Course Cirriculum at Ball State",
        subtitle = "Share of each source's world-region mentions, by decade. Today's borders.",
        caption = "Sources: Ball State Daily News headlines and Ball State undergraduate catalogs, 1970-1999, Digital Media Repository.") +
   theme_void() +
@@ -217,15 +217,15 @@ Replace the title with your claim, as Chambers does: what does this map show abo
 
 1.  Compare the two rows. Which regions are darker in the news than in the curriculum? Which are darker in the curriculum than in the news? What might explain each difference?
 
->
+> The Middle East is darker in the news than in the curriculum. Western Europe, Latin America, and China are darker in the curriculum than in the news. I think the explanation could be that the courses offered are more focused around those big ticket areas like Latin America, China, and Western Europe. What I did notice though is the amount of Soviet Union and Eastern Europe classes went down as they became more present in the news.
 
 2.  Compare the decades. Does any region darken in the news first and in the curriculum later? How does that compare with your side-by-side chart in Section 12 of your workspace?
 
->
+> The big one can see is China darkening slightly in the news  before it really darkens in the curriculum map. It does line up with the spikes in the graph from section 12.
 
 3.  Move one decision in Part 3: for example, put Turkey in Western Europe, or Afghanistan in the Middle East. Run Parts 3 and 4 again. Does your answer to question 1 change?
 
->
+> I do not think my answer to question one changes.
 
 ## Thinking like a historian about this map
 
