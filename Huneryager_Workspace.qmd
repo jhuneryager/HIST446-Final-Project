@@ -1008,4 +1008,4 @@ window_words %>%
 
 Which of these words point to the world beyond Indiana? Is any of them a place, a people, or an event your region patterns missed? Write down two or three ideas. 
 
->
+> The main ones that can be seen are the mentions of Iran and Iraq. I don't think either of them are missed in the regions patterns from the headlines but also the biggest spikes about the Middle East don't exactly line up with the amount they are mentioned within the texts.
